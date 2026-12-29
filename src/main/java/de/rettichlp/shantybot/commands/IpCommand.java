@@ -27,6 +27,6 @@ public class IpCommand extends CommandBase {
 
         String offline = ofNullable(api.isOffline()).map(b -> b ? "\n⛔ Der Server ist aktuell offline!" : "").orElse("");
 
-        event.reply("ShantyTown hat die IP **[shantytown.eu](https://shantytown.eu/)**%s%s%s" .formatted(version, maintenance, offline)).queue();
+        event.reply("ShantyTown hat die IP **[shantytown.eu](https://shantytown.eu/)**%s%s%s".formatted(version, maintenance, offline)).queue();
     }
 }
